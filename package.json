@@ -1,0 +1,24 @@
+{
+  "name": "unisa-exam-bot",
+  "version": "1.0.0",
+  "description": "Minimal Discord bot for tracking and counting down UNISA university exams",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node -e \"console.log('No automated tests configured')\""
+  },
+  "keywords": [
+    "discord",
+    "unisa",
+    "exams",
+    "commandkit"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "commandkit": "^0.1.6",
+    "discord.js": "^14.23.2",
+    "dotenv": "^16.4.5",
+    "node-cron": "^4.6.0"
+  }
+}

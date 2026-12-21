@@ -1,0 +1,9 @@
+/node_modules
+.env
+discloud.config
+bot.db
+interactions.txt
+NodeJsDefaultOpenAiAPI.txt
+regcommands.txt
+/Docs
+testConcurrency.js

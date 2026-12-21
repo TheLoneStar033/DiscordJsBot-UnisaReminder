@@ -1,0 +1,23 @@
+[
+  {
+    "id": "matematica-discreta",
+    "name": "Matematica Discreta",
+    "date": "2027-01-07",
+    "completed": false,
+    "note": "Raccogliere informazioni sulla nuova modalità d'esame"
+  },
+  {
+    "id": "sistemi-operativi",
+    "name": "Sistemi Operativi",
+    "date": "2027-01-12",
+    "completed": false,
+    "note": "Rivedere Prove Svolte Precedentemente"
+  },
+  {
+    "id": "analisi",
+    "name": "Analisi",
+    "date": "2027-01-27",
+    "completed": false,
+    "note": "Preparazione necessaria con 2 mesi di anticipo"
+  }
+]
